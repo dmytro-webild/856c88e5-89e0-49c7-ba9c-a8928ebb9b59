@@ -47,12 +47,12 @@ export default function PortfolioPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg",
+                    "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg?_wi=3",
                   imageAlt: "SPC flooring commercial installation",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg",
+                    "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg?_wi=3",
                   imageAlt: "SPC flooring professional finishing",
                 },
               ],
@@ -64,12 +64,12 @@ export default function PortfolioPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg",
+                    "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg?_wi=3",
                   imageAlt: "Vinyl flooring installation process",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg",
+                    "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg?_wi=3",
                   imageAlt: "Vinyl flooring family home",
                 },
               ],
@@ -81,12 +81,12 @@ export default function PortfolioPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg",
+                    "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg?_wi=3",
                   imageAlt: "Laminate flooring office space",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg",
+                    "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg?_wi=3",
                   imageAlt: "Laminate flooring maintenance",
                 },
               ],
@@ -98,12 +98,12 @@ export default function PortfolioPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg",
+                    "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg?_wi=3",
                   imageAlt: "Timber flooring luxury interior",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg",
+                    "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg?_wi=3",
                   imageAlt: "Timber flooring professional installation",
                 },
               ],

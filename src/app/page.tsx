@@ -55,7 +55,7 @@ export default function HomePage() {
           title="Premium Flooring Solutions for Modern Spaces"
           description="Refined Flooring delivers high-quality flooring solutions designed to elevate homes, offices, and commercial environments with durability, style, and professional installation."
           tag="Sri Lanka's Trusted Flooring Partner"
-          imageSrc="http://img.b2bpic.net/free-photo/mother-son-go-around-apartment-toy-car_1157-31622.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/mother-son-go-around-apartment-toy-car_1157-31622.jpg?_wi=1"
           imageAlt="Modern flooring installation showcase"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -65,21 +65,21 @@ export default function HomePage() {
               handle: "Homeowner, Colombo",
               testimonial: "Refined Flooring transformed our home with beautiful SPC flooring. Professional team and excellent work.",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-beautiful-middle-aged-business-woman_1262-3085.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-beautiful-middle-aged-business-woman_1262-3085.jpg?_wi=1",
             },
             {
               name: "Amal Jayawardena",
               handle: "Office Manager, Galle",
               testimonial: "Highly recommended for office flooring projects. Great quality and fast installation.",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/pretty-smiling-business-woman-standing-window_1262-1069.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pretty-smiling-business-woman-standing-window_1262-1069.jpg?_wi=1",
             },
             {
               name: "Samantha Fernando",
               handle: "Restaurant Owner, Kandy",
               testimonial: "Outstanding durability and aesthetic appeal. Our customers love the new floors!",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-black-jacket-happy-short-haired-girl-dark-suit-widely-sincerely-smiles-isolated-background_197531-18508.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-black-jacket-happy-short-haired-girl-dark-suit-widely-sincerely-smiles-isolated-background_197531-18508.jpg?_wi=1",
             },
             {
               name: "Roshan Silva",
@@ -142,11 +142,11 @@ export default function HomePage() {
               icon: Droplets,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg?_wi=1",
                   imageAlt: "SPC flooring installation",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg?_wi=1",
                   imageAlt: "SPC flooring modern design",
                 },
               ],
@@ -157,11 +157,11 @@ export default function HomePage() {
               icon: Square,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg?_wi=1",
                   imageAlt: "Vinyl flooring texture",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg?_wi=1",
                   imageAlt: "Vinyl flooring installation",
                 },
               ],
@@ -172,11 +172,11 @@ export default function HomePage() {
               icon: Layers,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg?_wi=1",
                   imageAlt: "Laminate flooring bedroom",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg?_wi=1",
                   imageAlt: "Laminate flooring living area",
                 },
               ],
@@ -187,11 +187,11 @@ export default function HomePage() {
               icon: Trees,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg?_wi=1",
                   imageAlt: "Timber hardwood flooring",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg?_wi=1",
                   imageAlt: "Timber flooring luxury finish",
                 },
               ],
