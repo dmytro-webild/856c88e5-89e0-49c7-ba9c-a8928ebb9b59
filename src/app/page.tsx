@@ -63,22 +63,28 @@ export default function HomePage() {
           testimonials={[
             {
               name: "Priya Mendis",              handle: "Homeowner, Colombo",              testimonial: "Refined Flooring transformed our home with beautiful SPC flooring. Professional team and excellent work.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-beautiful-middle-aged-business-woman_1262-3085.jpg"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-beautiful-middle-aged-business-woman_1262-3085.jpg"
+            },
             {
               name: "Amal Jayawardena",              handle: "Office Manager, Galle",              testimonial: "Highly recommended for office flooring projects. Great quality and fast installation.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/pretty-smiling-business-woman-standing-window_1262-1069.jpg"},
+              imageSrc: "http://img.b2bpic.net/free-photo/pretty-smiling-business-woman-standing-window_1262-1069.jpg"
+            },
             {
               name: "Samantha Fernando",              handle: "Restaurant Owner, Kandy",              testimonial: "Outstanding durability and aesthetic appeal. Our customers love the new floors!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-black-jacket-happy-short-haired-girl-dark-suit-widely-sincerely-smiles-isolated-background_197531-18508.jpg"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-black-jacket-happy-short-haired-girl-dark-suit-widely-sincerely-smiles-isolated-background_197531-18508.jpg"
+            },
             {
               name: "Roshan Silva",              handle: "Hotel Manager, Mount Lavinia",              testimonial: "Professional service from start to finish. Highly reliable and competent team.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-businessman_107420-84879.jpg"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-businessman_107420-84879.jpg"
+            },
           ]}
           buttons={[
             {
-              text: "Get a Free Quote",              href: "/contact"},
+              text: "Get a Free Quote",              href: "/contact"
+            },
             {
-              text: "Book a Site Visit",              href: "/contact"},
+              text: "Book a Site Visit",              href: "/contact"
+            },
           ]}
         />
       </div>
@@ -91,16 +97,20 @@ export default function HomePage() {
           metrics={[
             {
               icon: CheckCircle,
-              label: "Years of Excellence",              value: "15+"},
+              label: "Years of Excellence",              value: "15+"
+            },
             {
               icon: Building2,
-              label: "Projects Completed",              value: "500+"},
+              label: "Projects Completed",              value: "500+"
+            },
             {
               icon: Users,
-              label: "Happy Customers",              value: "1000+"},
+              label: "Happy Customers",              value: "1000+"
+            },
             {
               icon: Award,
-              label: "Quality Certified",              value: "ISO 9001"},
+              label: "Quality Certified",              value: "ISO 9001"
+            },
           ]}
         />
       </div>
@@ -114,36 +124,44 @@ export default function HomePage() {
               title: "SPC Flooring",              description: "100% waterproof, scratch resistant, ideal for homes and offices. Durable and modern with realistic wood and stone designs.",              icon: Droplets,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg",                  imageAlt: "SPC flooring installation"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg",                  imageAlt: "SPC flooring installation"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg",                  imageAlt: "SPC flooring modern design"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg",                  imageAlt: "SPC flooring modern design"
+                },
               ],
             },
             {
               title: "Vinyl Flooring",              description: "Comfortable and quiet underfoot, modern patterns and textures, affordable luxury flooring for any space.",              icon: Square,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg",                  imageAlt: "Vinyl flooring texture"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg",                  imageAlt: "Vinyl flooring texture"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg",                  imageAlt: "Vinyl flooring installation"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg",                  imageAlt: "Vinyl flooring installation"
+                },
               ],
             },
             {
               title: "Laminate Flooring",              description: "Natural wood appearance, durable and easy to maintain, perfect for bedrooms and living rooms.",              icon: Layers,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg",                  imageAlt: "Laminate flooring bedroom"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg",                  imageAlt: "Laminate flooring bedroom"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg",                  imageAlt: "Laminate flooring living area"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg",                  imageAlt: "Laminate flooring living area"
+                },
               ],
             },
             {
               title: "Timber Flooring",              description: "Natural hardwood elegance, long-lasting premium flooring, adds warmth and value to interiors.",              icon: Trees,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg",                  imageAlt: "Timber hardwood flooring"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg",                  imageAlt: "Timber hardwood flooring"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg",                  imageAlt: "Timber flooring luxury finish"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg",                  imageAlt: "Timber flooring luxury finish"
+                },
               ],
             },
           ]}
@@ -161,7 +179,8 @@ export default function HomePage() {
           textboxLayout="default"
           useInvertedBackground={false}
           names={[
-            "Premium Quality Materials",            "Professional Installation Team",            "Competitive Pricing",            "Fast Project Completion",            "Modern Design Options",            "Reliable Customer Service",            "Free Consultations",            "Warranty Guaranteed"]}
+            "Premium Quality Materials",            "Professional Installation Team",            "Competitive Pricing",            "Fast Project Completion",            "Modern Design Options",            "Reliable Customer Service",            "Free Consultations",            "Warranty Guaranteed"
+          ]}
           speed={40}
           showCard={true}
         />
@@ -171,17 +190,23 @@ export default function HomePage() {
         <TestimonialCardTwelve
           testimonials={[
             {
-              id: "1",              name: "Priya Mendis",              imageSrc: "http://img.b2bpic.net/free-photo/business-woman-posing-street_23-2148213468.jpg",              imageAlt: "Priya Mendis"},
+              id: "1",              name: "Priya Mendis",              imageSrc: "http://img.b2bpic.net/free-photo/business-woman-posing-street_23-2148213468.jpg",              imageAlt: "Priya Mendis"
+            },
             {
-              id: "2",              name: "Amal Jayawardena",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-businessman-with-tie_1098-2867.jpg",              imageAlt: "Amal Jayawardena"},
+              id: "2",              name: "Amal Jayawardena",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-businessman-with-tie_1098-2867.jpg",              imageAlt: "Amal Jayawardena"
+            },
             {
-              id: "3",              name: "Samantha Fernando",              imageSrc: "http://img.b2bpic.net/free-photo/content-beautiful-businesswoman-standing-window_1262-1778.jpg",              imageAlt: "Samantha Fernando"},
+              id: "3",              name: "Samantha Fernando",              imageSrc: "http://img.b2bpic.net/free-photo/content-beautiful-businesswoman-standing-window_1262-1778.jpg",              imageAlt: "Samantha Fernando"
+            },
             {
-              id: "4",              name: "Roshan Silva",              imageSrc: "http://img.b2bpic.net/free-photo/young-businessman-happy-expression_1194-1641.jpg",              imageAlt: "Roshan Silva"},
+              id: "4",              name: "Roshan Silva",              imageSrc: "http://img.b2bpic.net/free-photo/young-businessman-happy-expression_1194-1641.jpg",              imageAlt: "Roshan Silva"
+            },
             {
-              id: "5",              name: "Chaminda Wijesinghe",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-businessman-sitting-desk-table-business-company-office_482257-16773.jpg",              imageAlt: "Chaminda Wijesinghe"},
+              id: "5",              name: "Chaminda Wijesinghe",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-businessman-sitting-desk-table-business-company-office_482257-16773.jpg",              imageAlt: "Chaminda Wijesinghe"
+            },
             {
-              id: "6",              name: "Kavya Perera",              imageSrc: "http://img.b2bpic.net/free-vector/avatar-collection_23-2147503327.jpg",              imageAlt: "Kavya Perera"},
+              id: "6",              name: "Kavya Perera",              imageSrc: "http://img.b2bpic.net/free-vector/avatar-collection_23-2147503327.jpg",              imageAlt: "Kavya Perera"
+            },
           ]}
           cardTitle="Over 1000+ customers trust Refined Flooring to deliver exceptional results and premium installations"
           cardTag="Customer Testimonials"
@@ -192,16 +217,19 @@ export default function HomePage() {
 
       <div id="home-contact-cta" data-section="home-contact-cta">
         <ContactText
-          text="Transform Your Space with Premium Flooring. Contact Refined Flooring today for a free consultation and competitive quotation."
+          text="Ready to upgrade your space? Get a free consultation and quote from Refined Flooring today"
           animationType="entrance-slide"
           buttons={[
             {
-              text: "Get Free Quote",              href: "/contact"},
+              text: "Get Free Quote",              href: "/contact"
+            },
             {
-              text: "WhatsApp Us",              href: "https://wa.me/94727094754"},
+              text: "WhatsApp Us",              href: "https://wa.me/94727094754"
+            },
           ]}
           background={{
-            variant: "plain"}}
+            variant: "plain"
+          }}
           useInvertedBackground={false}
         />
       </div>
@@ -210,9 +238,11 @@ export default function HomePage() {
         <FooterLogoReveal
           logoText="Refined Flooring"
           leftLink={{
-            text: "Privacy Policy",            href: "/"}}
+            text: "Privacy Policy",            href: "/"
+          }}
           rightLink={{
-            text: "Terms of Service",            href: "/"}}
+            text: "Terms of Service",            href: "/"
+          }}
         />
       </div>
     </ThemeProvider>
