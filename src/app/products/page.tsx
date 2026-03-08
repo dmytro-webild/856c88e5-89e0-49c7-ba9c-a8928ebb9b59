@@ -48,7 +48,7 @@ export default function ProductsPage() {
           title="Our Premium Flooring Product Range"
           description="Explore our comprehensive collection of flooring solutions designed to meet every style, budget, and durability requirement for residential and commercial spaces."
           tag="High-Quality Materials"
-          imageSrc="http://img.b2bpic.net/free-photo/mother-son-go-around-apartment-toy-car_1157-31622.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/mother-son-go-around-apartment-toy-car_1157-31622.jpg?_wi=2"
           imageAlt="Premium flooring product showcase"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -58,21 +58,21 @@ export default function ProductsPage() {
               handle: "Homeowner, Colombo",
               testimonial: "The SPC flooring is incredibly durable and looks amazing in our living room!",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-beautiful-middle-aged-business-woman_1262-3085.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-beautiful-middle-aged-business-woman_1262-3085.jpg?_wi=2",
             },
             {
               name: "Amal Jayawardena",
               handle: "Office Manager, Galle",
               testimonial: "Perfect for high-traffic commercial spaces. Excellent quality and finish.",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/pretty-smiling-business-woman-standing-window_1262-1069.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pretty-smiling-business-woman-standing-window_1262-1069.jpg?_wi=2",
             },
             {
               name: "Samantha Fernando",
               handle: "Restaurant Owner, Kandy",
               testimonial: "The vinyl flooring is ideal for our kitchen. Easy to clean and beautiful!",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-black-jacket-happy-short-haired-girl-dark-suit-widely-sincerely-smiles-isolated-background_197531-18508.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-black-jacket-happy-short-haired-girl-dark-suit-widely-sincerely-smiles-isolated-background_197531-18508.jpg?_wi=2",
             },
           ]}
           buttons={[
@@ -94,11 +94,11 @@ export default function ProductsPage() {
               icon: Droplets,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/image-windows-morden-office-building_1112-928.jpg?_wi=2",
                   imageAlt: "SPC flooring waterproof quality",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-using-sand-paper-carpentry-workshop-concept_23-2148640281.jpg?_wi=2",
                   imageAlt: "SPC flooring installation detail",
                 },
               ],
@@ -109,11 +109,11 @@ export default function ProductsPage() {
               icon: Square,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/close-view-young-worker-laying-floor-with-laminated-flooring-boards_231208-4218.jpg?_wi=2",
                   imageAlt: "Vinyl flooring comfort underfoot",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/mother-child-playing-kitchen-floor-having-fun_176420-19765.jpg?_wi=2",
                   imageAlt: "Vinyl flooring family friendly",
                 },
               ],
@@ -124,11 +124,11 @@ export default function ProductsPage() {
               icon: Layers,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/colleagues-communicating-break_23-2147679089.jpg?_wi=2",
                   imageAlt: "Laminate flooring natural look",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-cleaning-his-house_23-2148112335.jpg?_wi=2",
                   imageAlt: "Laminate flooring easy maintenance",
                 },
               ],
@@ -139,11 +139,11 @@ export default function ProductsPage() {
               icon: Trees,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/woman-talking-phone-office_23-2147668940.jpg?_wi=2",
                   imageAlt: "Timber flooring luxury finish",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-tiling-floor_23-2149344004.jpg?_wi=2",
                   imageAlt: "Timber flooring premium quality",
                 },
               ],
