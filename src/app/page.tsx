@@ -45,7 +45,7 @@ export default function HomePage() {
     >
       <div id="nav" data-section="nav">
         <NavbarStyleApple
-          brandName="Refined Flooring"
+          brandName="Refined Floors"
           navItems={navItems}
         />
       </div>
