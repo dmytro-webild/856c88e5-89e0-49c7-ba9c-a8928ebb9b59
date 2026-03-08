@@ -190,16 +190,16 @@ export default function HomePage() {
         <TestimonialCardTwelve
           testimonials={[
             {
-              id: "1",              name: "Priya Mendis",              imageSrc: "http://img.b2bpic.net/free-photo/business-woman-posing-street_23-2148213468.jpg",              imageAlt: "Priya Mendis"
+              id: "1",              name: "Priya Mendis",              imageSrc: "http://img.b2bpic.net/free-photo/view-jami-ul-alfar-mosque-colombo-sri-lanka-blue-sky-backgound_181624-38434.jpg?id=15433132",              imageAlt: "Priya Mendis"
             },
             {
-              id: "2",              name: "Amal Jayawardena",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-businessman-with-tie_1098-2867.jpg",              imageAlt: "Amal Jayawardena"
+              id: "2",              name: "Amal Jayawardena",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-dancer-s-hand-floor_23-2148004017.jpg?id=3478800",              imageAlt: "Amal Jayawardena"
             },
             {
-              id: "3",              name: "Samantha Fernando",              imageSrc: "http://img.b2bpic.net/free-photo/content-beautiful-businesswoman-standing-window_1262-1778.jpg",              imageAlt: "Samantha Fernando"
+              id: "3",              name: "Samantha Fernando",              imageSrc: "http://img.b2bpic.net/premium-photo/purchase-pvc-vinyl-flooring-choosing-vinyl-floor-from-samples-different-colors-store-closeup-hand-holding-vinyl-board-before-shopping_858934-123.jpg?id=41105441",              imageAlt: "Samantha Fernando"
             },
             {
-              id: "4",              name: "Roshan Silva",              imageSrc: "http://img.b2bpic.net/free-photo/young-businessman-happy-expression_1194-1641.jpg",              imageAlt: "Roshan Silva"
+              id: "4",              name: "Roshan Silva",              imageSrc: "http://img.b2bpic.net/premium-photo/modern-vinyl-plank-flooring-kitchen-ar-169-style-raw-v-6-job-id-eb832885d9e046e9801e063e392c7d4c_939033-127581.jpg?id=301956265",              imageAlt: "Roshan Silva"
             },
             {
               id: "5",              name: "Chaminda Wijesinghe",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-businessman-sitting-desk-table-business-company-office_482257-16773.jpg",              imageAlt: "Chaminda Wijesinghe"
