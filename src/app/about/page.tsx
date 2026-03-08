@@ -44,27 +44,20 @@ export default function AboutPage() {
         <AboutMetric
           title="Refined Flooring is a trusted flooring solutions provider in Sri Lanka specializing in premium flooring installations for residential and commercial projects. Our team combines high-quality materials with expert craftsmanship to create beautiful and durable floors that transform any space."
           useInvertedBackground={false}
+          metricsAnimation="blur-reveal"
           metrics={[
             {
               icon: CheckCircle,
-              label: "Years of Excellence",
-              value: "15+",
-            },
+              label: "Years of Excellence",              value: "15+"},
             {
               icon: Building2,
-              label: "Projects Completed",
-              value: "500+",
-            },
+              label: "Projects Completed",              value: "500+"},
             {
               icon: Users,
-              label: "Happy Customers",
-              value: "1000+",
-            },
+              label: "Happy Customers",              value: "1000+"},
             {
               icon: Award,
-              label: "Quality Certified",
-              value: "ISO 9001",
-            },
+              label: "Quality Certified",              value: "ISO 9001"},
           ]}
         />
       </div>
@@ -77,15 +70,7 @@ export default function AboutPage() {
           textboxLayout="default"
           useInvertedBackground={false}
           names={[
-            "Quality Excellence",
-            "Customer Focus",
-            "Professional Integrity",
-            "Innovation & Design",
-            "Affordable Luxury",
-            "Reliable Service",
-            "Sustainable Practices",
-            "Community Partnership",
-          ]}
+            "Quality Excellence",            "Customer Focus",            "Professional Integrity",            "Innovation & Design",            "Affordable Luxury",            "Reliable Service",            "Sustainable Practices",            "Community Partnership"]}
           speed={40}
           showCard={true}
         />
@@ -97,17 +82,12 @@ export default function AboutPage() {
           animationType="entrance-slide"
           buttons={[
             {
-              text: "Start Your Project",
-              href: "/contact",
-            },
+              text: "Start Your Project",              href: "/contact"},
             {
-              text: "View Our Portfolio",
-              href: "/portfolio",
-            },
+              text: "View Our Portfolio",              href: "/portfolio"},
           ]}
           background={{
-            variant: "plain",
-          }}
+            variant: "plain"}}
           useInvertedBackground={false}
         />
       </div>
@@ -116,13 +96,9 @@ export default function AboutPage() {
         <FooterLogoReveal
           logoText="Refined Flooring"
           leftLink={{
-            text: "Privacy Policy",
-            href: "#",
-          }}
+            text: "Privacy Policy",            href: "#"}}
           rightLink={{
-            text: "Terms of Service",
-            href: "#",
-          }}
+            text: "Terms of Service",            href: "#"}}
         />
       </div>
     </ThemeProvider>
